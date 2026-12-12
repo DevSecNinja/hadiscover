@@ -26,7 +26,7 @@ jobs:
       security-events: write
     with:
       # renovate: datasource=github-releases depName=jdx/mise
-      mise-version: "2026.9.6"
+      mise-version: "2026.11.14"
       # A failing linter fails the run, not only gitleaks.
       lint-fail-on-error: true
       lint-dprint: false

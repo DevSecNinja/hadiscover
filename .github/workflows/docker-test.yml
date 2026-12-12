@@ -35,7 +35,7 @@ jobs:
 
       - name: Publish test results
         if: always()
-        uses: DevSecNinja/.github/actions/test-report@2eaa83a731b119d02137a7908f5582a8bfd85826 # v5.0.0
+        uses: DevSecNinja/.github/actions/test-report@9ff5eeebf97f7884479f42fc4b7aa9622604f85a # v6.0.1
         with:
           paths: backend/junit.xml
           title: Backend pytest

@@ -13,6 +13,7 @@
     "github>DevSecNinja/.github//.renovate/labels.json5",
     "github>DevSecNinja/.github//.renovate/packageRules.json5",
     "github>DevSecNinja/.github//.renovate/semanticCommits.json5",
+    "github>DevSecNinja/.github//.renovate/typescript-eslint.json5",
   ],
   // pre-commit runs in the devcontainer (post-create.sh) and before every
   // commit, but Renovate's pre-commit manager is off by default, so the hook

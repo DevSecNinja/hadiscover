@@ -3,7 +3,7 @@
 This devcontainer provides a complete development environment for hadiscover with:
 
 - **Python 3.12** with backend virtual environment pre-configured
-- **Node.js 24** with frontend dependencies pre-installed
+- **Node.js** (version pinned in `devcontainer.json`) with frontend dependencies pre-installed
 - **Docker-in-Docker** for building and testing containers
 - **GitHub CLI** for repository management
 - **VS Code extensions** for Python, TypeScript, Biome, and more
